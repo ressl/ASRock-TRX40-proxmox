@@ -34,3 +34,11 @@ I started this project based on the well known video on the Ultimate Hackintosh 
 ## ToDo:
 * Fix AMD Reset Bug
 * Fix Dr Debug 99 error on reboot when passing USB controllers to VM, even with above BIOS settings not solved
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
