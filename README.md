@@ -1,4 +1,8 @@
 # ASRock-TRX40-proxmox
+<!-- ressl-badges -->
+![Perl](https://img.shields.io/badge/Perl-0298C3)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
 A macOS Catalina project running on Proxmox VM with hardware passthrough for ASRock TRX40 motherboard
 
 I started this project based on the well known video on the Ultimate Hackintosh but didn't want to wait the instructions (forever), I found a post by @Fabiosun on MAcOS86.it https://www.macos86.it/topic/2509-guide-trx40-osx-bare-metal-proxmox-setup62-1-updated-12-05-2020/ which gave a good starting point and loads of info but still ran into HW specific issues so decided to keep track of my config files and share it with the community.
